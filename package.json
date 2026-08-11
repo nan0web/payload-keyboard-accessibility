@@ -37,6 +37,8 @@
     "test:releases": "node --test --test-timeout=9999 'tests/**/*.test.js'",
     "test": "node --test --test-timeout=9999 'tests/**/*.test.js' 'src/**/*.test.js'",
     "test:e2e": "node --test --test-name-pattern=e2e",
+    "pack:check": "pnpm pack --pack-destination .artifacts",
+    "pack:local": "pnpm pack --pack-destination .artifacts",
     "test:all": "pnpm test && pnpm knip && pnpm audit"
   },
   "devDependencies": {

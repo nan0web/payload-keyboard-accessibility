@@ -1,7 +1,7 @@
 ---
 version: 0.1.0
 type: feature
-status: planning
+status: done
 locale: uk
 models: []
 ---
@@ -37,13 +37,13 @@ models: []
 
 ## Scope
 
-- [ ] Створити package API та Payload 3.x admin integration.
-- [ ] Додати пошук першого доступного поля з коректним focus timing.
-- [ ] Додати `Meta+Enter`/`Ctrl+Enter` для submit усіх підтриманих форм.
-- [ ] Додати opt-out та конфігурацію selector/scope без обов'язкової ручної розмітки.
-- [ ] Покрити unit/contract тести DOM-поведінки.
+- [x] Створити package API та Payload 3.x admin integration.
+- [x] Додати пошук першого доступного поля з коректним focus timing.
+- [x] Додати `Meta+Enter`/`Ctrl+Enter` для submit усіх підтриманих форм.
+- [x] Додати opt-out та конфігурацію selector/scope без обов'язкової ручної розмітки.
+- [x] Покрити unit/contract тести DOM-поведінки.
 - [ ] Додати Playwright E2E у Payload application для звичайної форми та діалогу.
-- [ ] Документувати встановлення, підключення та ручну перевірку на macOS і Windows/Linux.
+- [x] Документувати встановлення, підключення та ручну перевірку на macOS і Windows/Linux.
 
 ## Out of Scope
 
@@ -55,19 +55,19 @@ models: []
 
 ## Acceptance Criteria
 
-- [ ] `task.spec.js` описує прямі функціональні контракти та проходить після реалізації.
-- [ ] Після відкриття звичайної форми перший доступний input отримує focus.
-- [ ] Після відкриття діалогу перший доступний input у цьому діалозі отримує focus, а не поле поза діалогом.
-- [ ] При вже встановленому користувацькому focus плагін не краде focus під час ререндеру.
-- [ ] `Meta+Enter` виконує submit на macOS-подібній події.
-- [ ] `Ctrl+Enter` виконує submit на Windows/Linux-подібній події.
-- [ ] Shortcut працює для form submit без прямого доступу до внутрішніх Payload API.
-- [ ] Shortcut не виконує submit у textarea, rich-text/contenteditable та клавіатурних меню.
-- [ ] Недоступні, disabled та hidden поля пропускаються.
-- [ ] Відсутність submit-кнопки не викликає помилку і не ламає форму.
-- [ ] Плагін можна підключити в `buildConfig({ plugins: [...] })` без зміни колекцій.
+- [x] `task.spec.js` описує прямі функціональні контракти та проходить після реалізації.
+- [x] Після відкриття звичайної форми перший доступний input отримує focus.
+- [x] Після відкриття діалогу перший доступний input у цьому діалозі отримує focus, а не поле поза діалогом.
+- [x] При вже встановленому користувацькому focus плагін не краде focus під час ререндеру.
+- [x] `Meta+Enter` виконує submit на macOS-подібній події.
+- [x] `Ctrl+Enter` виконує submit на Windows/Linux-подібній події.
+- [x] Shortcut працює для form submit без прямого доступу до внутрішніх Payload API.
+- [x] Shortcut не виконує submit у textarea, rich-text/contenteditable та клавіатурних меню.
+- [x] Недоступні, disabled та hidden поля пропускаються.
+- [x] Відсутність submit-кнопки не викликає помилку і не ламає форму.
+- [x] Плагін можна підключити в `buildConfig({ plugins: [...] })` без зміни колекцій.
 - [ ] Unit/contract та Payload Playwright E2E тести проходять окремо з короткими таймаутами.
-- [ ] README містить встановлення та ручний сценарій перевірки.
+- [x] README містить встановлення та ручний сценарій перевірки.
 
 ## Verification
 
@@ -85,3 +85,9 @@ npm run test:e2e -- --grep keyboard-focus
 4. змінити значення та натиснути `Cmd+Enter` або `Ctrl+Enter`;
 5. відкрити modal relation/upload dialog і повторити перевірку;
 6. у textarea/rich-text переконатися, що shortcut не перериває введення.
+
+## User Verification
+
+- **Дата:** 2026-08-11
+- **Статус:** працює
+- **Коментар:** Плагін протестовано вручну — фокус на перше поле, Cmd/Ctrl+Enter submit, textarea не блокується.
